@@ -1,6 +1,6 @@
 # Hugo Starter with Netlify CMS
 
-Dead-simple Hugo theme with Netlify CMS integration. Intended to be a starter for creating your own theme with an out-of-the-box Netlify CMS integration.
+Dead-simple Hugo theme with Netlify CMS integration. Intended to be a starter for creating your own theme with an out-of-the-box Netlify CMS integration. It is intended to be used as a template for a blog but it can be used in any way possible.
 
 ## Getting started
 
@@ -30,3 +30,6 @@ The Netlify CMS configuration file can be found in `static/admin/config.yml`.
 To learn more about building themes in Hugo, refer to Hugo's [templating documentation](https://gohugo.io/templates/).
 
 To learn more about Decap (Netlify) CMS [decap](https://decapcms.org/).
+
+## refering
+This project is based on the project [hugo-starter-netlify-cms](https://github.com/ericmurphyxyz/hugo-starter-netlify-cms)
