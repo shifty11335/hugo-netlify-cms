@@ -31,5 +31,5 @@ To learn more about building themes in Hugo, refer to Hugo's [templating documen
 
 To learn more about Decap (Netlify) CMS [decap](https://decapcms.org/).
 
-## refering
+## Referring
 This project is based on the project [hugo-starter-netlify-cms](https://github.com/ericmurphyxyz/hugo-starter-netlify-cms)
